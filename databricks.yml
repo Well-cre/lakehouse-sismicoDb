@@ -1,0 +1,19 @@
+bundle:
+  name: lakehouse-sismicoDb
+
+include:
+  - resources/*.yml
+
+variables:
+  ano:
+    description: Ano que sera extraido pelos notebooks Bronze
+    default: "2025"
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      profile: lakehouse-sismico
+  prod:
+    mode: production
